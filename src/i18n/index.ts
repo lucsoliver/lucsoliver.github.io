@@ -15,20 +15,25 @@ const resources = {
       },
       home: {
         title: "Lucas Oliveira",
-        subtitle: "Front-end Developer",
+        subtitle: "Software Developer",
+        role: "Front-end & Mobile Development",
         links: "Links",
         contact: "Contact",
       },
       about: {
         about: "About",
         title: "Lucas Oliveira",
-        subtitle: "Front-end Developer",
+        subtitle: "Software Developer",
         present: "Currently",
         past: "Previously",
         pos: "🎓 Post-graduation in Software Engineering",
         job: "🏢 Worked at ALFA Software AutoPeças",
         description:
-          "With 5 years of development experience, I use my creativity and technical expertise to create solutions that simplify and solve everyday challenges and result in modern, accessible interfaces focused on the best user experience.",
+          "Focused on Front-end development, with experience in web, mobile, and desktop applications.",
+        descriptionTwo:
+          "My main technology stack includes TypeScript, React, Vue.js, and React Native, as well as experience with Laravel, PHP, and WordPress.\nHowever, I believe that programming languages are not a limitation, as I can quickly adapt to new technologies and frameworks as needed.",
+        descriptionThree:
+          "I am always seeking professional growth, improving my skills and keeping up with new technologies and trends in software development.",
         interests: "Interests",
         interestsDescription: {
           tech: "Technology",
@@ -199,20 +204,25 @@ const resources = {
       },
       home: {
         title: "Lucas Oliveira",
-        subtitle: "Desenvolvedor Front-end",
+        subtitle: "Software Developer",
+        role: "Desenvolvimento Front-end e Mobile",
         contact: "Contate-me",
         links: "Links",
       },
       about: {
         about: "Sobre",
         title: "Lucas Oliveira",
-        subtitle: "Desenvolvedor Front-end",
+        subtitle: "Software Developer",
         present: "Atualmente",
         past: "Anteriormente",
         pos: "🎓 Pós-graduação em Engenharia de Software",
         job: "🏢 Trabalhei na ALFA Software AutoPeças",
         description:
-          "Com 5 anos de experiência em desenvolvimento, utilizo minha criatividade e expertise técnica para criar soluções que simplificam e resolvem desafios do dia a dia e resultam em interfaces modernas, acessíveis e focadas na melhor experiência do usuário.",
+          "Focado em desenvolvimento Front-end, com experiência em aplicações web, mobile e desktop.",
+        descriptionTwo:
+          "Meu stack tecnológico principal inclui TypeScript, React, Vue.js e React Native, além de experiência com Laravel, PHP e WordPress.\nNo entanto, acredito que linguagens de programação não são uma limitação, pois consigo me adaptar rapidamente a novas tecnologias e frameworks, conforme a necessidade.",
+        descriptionThree:
+          "Estou sempre em busca de evolução profissional, aprimorando minhas habilidades e acompanhando novas tecnologias e tendências do desenvolvimento de software.",
         interests: "Interesses",
         interestsDescription: {
           tech: "Tecnologia",

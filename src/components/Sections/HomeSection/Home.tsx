@@ -24,6 +24,7 @@ function Home() {
           </h1>
 
           <p className={styles.homeSubtitle}>{t("home.subtitle")}</p>
+          <p className={styles.homeRole}>{t("home.role")}</p>
 
           <div className={styles.homeActions}>
             <Contact className={styles.mobileSocialLinks} />

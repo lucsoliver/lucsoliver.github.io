@@ -115,9 +115,19 @@
   }
 }
 
-.aboutDescription {
-  font-size: 1.125rem;
+.aboutDescription,
+.aboutDescriptionTwo {
+  font-size: 1rem;
   margin-bottom: 1.5rem;
+}
+
+.aboutDescriptionTwo {
+  white-space: pre-line;
+}
+
+.aboutDescriptionThree {
+  font-size: 0.9rem;
+  margin: 1.5rem 0;
 }
 
 .aboutPresent {
@@ -530,33 +540,48 @@
 
   .aboutTitle {
     order: 2;
+    line-height: 1;
+    margin-bottom: 0;
   }
 
   .aboutSubtitle {
     order: 3;
+    margin-bottom: 0.5rem;
+  }
+
+  .aboutDescription {
+    order: 4;
+    width: 100%;
+    margin-bottom: 0;
   }
 
   .aboutCV {
     display: block;
-    order: 4;
+    order: 5;
     width: 100%;
     max-width: 24rem;
     margin: 1.5rem 0;
   }
 
-  .aboutDescription {
-    order: 5;
+  .aboutDescriptionTwo {
+    order: 6;
     width: 100%;
     margin-bottom: 1.5rem;
   }
 
   .aboutPresent {
-    order: 6;
+    order: 7;
+    margin-bottom: 0;
+  }
+
+  .aboutDescriptionThree {
+    order: 8;
+    width: 100%;
     margin-bottom: 1.5rem;
   }
 
   .aboutInterests {
-    order: 7;
+    order: 9;
     max-width: 24rem;
   }
 }

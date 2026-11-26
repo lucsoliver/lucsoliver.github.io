@@ -32,6 +32,9 @@ function About() {
             </h2>
             <span className={styles.aboutSubtitle}>{t("about.subtitle")}</span>
             <p className={styles.aboutDescription}>{t("about.description")}</p>
+            <p className={styles.aboutDescriptionTwo}>
+              {t("about.descriptionTwo")}
+            </p>
             <div className={styles.aboutPresent}>
               <h2>{t("about.past")}</h2>
               <span>{t("about.job")}</span>
@@ -44,6 +47,9 @@ function About() {
                 {t("about.links")}
               </a>
             </div> */}
+            <p className={styles.aboutDescriptionThree}>
+              {t("about.descriptionThree")}
+            </p>
           </div>
           <div className={styles.aboutSide}>
             <div className={styles.aboutAvatar}>
