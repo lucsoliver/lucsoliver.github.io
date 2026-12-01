@@ -174,7 +174,7 @@ function NavBar() {
 
   const cvPdfHref =
     i18n.language === "pt"
-      ? "/docs/CV_Lucas_Oliveira_Novembro2026.pdf"
+      ? "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf"
       : "/docs/CV_Lucas_Oliveira_October2026.pdf";
   const cvDownloadName =
     i18n.language === "pt"

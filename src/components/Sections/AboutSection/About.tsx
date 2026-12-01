@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import styles from "./About.module.css";
 
-const cvPdf = "/docs/CV_Lucas_Oliveira_Novembro2026.pdf";
+const cvPdf = "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf";
 const cvPdfEN = "/docs/CV_Lucas_Oliveira_October2026.pdf";
 
 function About() {

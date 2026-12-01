@@ -7,7 +7,7 @@ import { socialLinks } from "../../data/socials";
 import { useCopyToClipboard } from "../../hooks/useCopyToClipboard";
 import styles from "./Linkbio.module.css";
 
-const cvPdf = "/docs/CV_Lucas_Oliveira_Novembro2026.pdf";
+const cvPdf = "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf";
 const cvPdfEN = "/docs/CV_Lucas_Oliveira_October2026.pdf";
 
 function Links() {
