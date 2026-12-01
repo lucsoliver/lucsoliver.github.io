@@ -97,15 +97,17 @@
 .aboutTitle {
   font-size: 2.25rem;
   font-family: PoppinsBold;
-  margin-bottom: 0.5rem;
+  /* margin-bottom: 0.5rem; */
   line-height: 1.5;
   max-width: fit-content;
   text-align: start;
 }
 
 .aboutSubtitle {
+  display: block;
   font-size: 1.25rem;
   font-family: PoppinsMedium;
+  margin: 0.5rem 0 0.5rem 0;
   text-align: start;
 }
 

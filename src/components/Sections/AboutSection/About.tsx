@@ -31,7 +31,7 @@ function About() {
               {firstName} {lastName}
             </h2>
             <span className={styles.aboutSubtitle}>{t("about.subtitle")}</span>
-            <p className={styles.aboutDescription}>{t("about.description")}</p>
+            {/* <p className={styles.aboutDescription}>{t("about.description")}</p> */}
             <p className={styles.aboutDescriptionTwo}>
               {t("about.descriptionTwo")}
             </p>

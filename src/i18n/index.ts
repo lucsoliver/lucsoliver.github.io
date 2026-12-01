@@ -28,8 +28,8 @@ const resources = {
         past: "Previously",
         pos: "🎓 Post-graduation in Software Engineering",
         job: "🏢 Worked at ALFA Software AutoPeças",
-        description:
-          "Focused on Front-end development, with experience in web, mobile, and desktop applications.",
+        // description:
+        //   "Focused on Front-end development, with experience in web, mobile, and desktop applications.",
         descriptionTwo:
           "My main technology stack includes TypeScript, React, Vue.js, and React Native, as well as experience with Laravel, PHP, and WordPress.\nHowever, I believe that programming languages are not a limitation, as I can quickly adapt to new technologies and frameworks as needed.",
         descriptionThree:
@@ -217,8 +217,8 @@ const resources = {
         past: "Anteriormente",
         pos: "🎓 Pós-graduação em Engenharia de Software",
         job: "🏢 Trabalhei na ALFA Software AutoPeças",
-        description:
-          "Focado em desenvolvimento Front-end, com experiência em aplicações web, mobile e desktop.",
+        // description:
+        //   "Focado em desenvolvimento Front-end, com experiência em aplicações web, mobile e desktop.",
         descriptionTwo:
           "Meu stack tecnológico principal inclui TypeScript, React, Vue.js e React Native, além de experiência com Laravel, PHP e WordPress.\nNo entanto, acredito que linguagens de programação não são uma limitação, pois consigo me adaptar rapidamente a novas tecnologias e frameworks, conforme a necessidade.",
         descriptionThree:
