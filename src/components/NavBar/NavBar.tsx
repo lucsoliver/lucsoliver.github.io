@@ -11,6 +11,7 @@ import {
   initHighlightColor,
   DEFAULT_HIGHLIGHT_COLOR,
 } from "../../utils/highlightColor";
+import { LINKS } from "../../constants/links";
 
 const sections = [
   { id: "home", label: "nav.home" },
@@ -172,14 +173,36 @@ function NavBar() {
     }
   }, [showSectionNav]);
 
-  const cvPdfHref =
-    i18n.language === "pt"
-      ? "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf"
-      : "/docs/CV_Lucas_Oliveira_October2026.pdf";
+  const cvPdfHref = i18n.language === "pt" ? LINKS.resume : LINKS.resumeEn;
   const cvDownloadName =
     i18n.language === "pt"
       ? "lucas-oliveira-cv-ptbr.pdf"
       : "lucas-oliveira-cv-en.pdf";
+
+  const handleCvDownload = async () => {
+    try {
+      const response = await fetch(cvPdfHref);
+
+      if (!response.ok) {
+        throw new Error("Falha ao baixar o currículo");
+      }
+
+      const blob = await response.blob();
+      const objectUrl = URL.createObjectURL(blob);
+
+      const link = document.createElement("a");
+      link.href = objectUrl;
+      link.download = cvDownloadName;
+
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
+      setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+    } catch (error) {
+      console.error("Erro ao baixar currículo:", error);
+    }
+  };
 
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
   const homeLabel = i18n.language === "pt" ? "Início" : "Home";
@@ -281,14 +304,14 @@ function NavBar() {
                       {t("nav.work")}
                     </button>
                     <span className={styles.divisor}>/</span>
-                    <a
-                      href={cvPdfHref}
-                      download={cvDownloadName}
+                    <button
+                      type="button"
+                      onClick={handleCvDownload}
                       className={styles.navToggle}
                       aria-label={t("nav.cv")}
                     >
                       {t("nav.cv")}
-                    </a>
+                    </button>
                   </>
                 ) : (
                   <>
@@ -300,14 +323,14 @@ function NavBar() {
                       {t("nav.work")}
                     </button>
                     <span className={styles.divisor}>/</span>
-                    <a
-                      href={cvPdfHref}
-                      download={cvDownloadName}
+                    <button
+                      type="button"
+                      onClick={handleCvDownload}
                       className={styles.navToggle}
                       aria-label={t("nav.cv")}
                     >
                       {t("nav.cv")}
-                    </a>
+                    </button>
                   </>
                 )}
               </div>
@@ -472,15 +495,17 @@ function NavBar() {
                   {t("nav.work")}
                 </button>
 
-                <a
-                  href={cvPdfHref}
-                  download={cvDownloadName}
+                <button
+                  type="button"
+                  onClick={() => {
+                    void handleCvDownload();
+                    setIsMenuOpen(false);
+                  }}
                   className={styles.mobileLink}
                   draggable="false"
-                  onClick={() => setIsMenuOpen(false)}
                 >
                   {t("nav.cv")}
-                </a>
+                </button>
               </div>
             </div>
           </div>

@@ -1,9 +1,7 @@
 import { useState, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import styles from "./About.module.css";
-
-const cvPdf = "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf";
-const cvPdfEN = "/docs/CV_Lucas_Oliveira_October2026.pdf";
+import { LINKS } from "../../../constants/links";
 
 function About() {
   const { t } = useTranslation();
@@ -97,7 +95,7 @@ function About() {
                   <div className={styles.modalButtons}>
                     <a
                       className={styles.modalButton}
-                      href={cvPdf}
+                      href={LINKS.resume}
                       target="_blank"
                       rel="noopener noreferrer"
                       draggable="false"
@@ -106,7 +104,7 @@ function About() {
                     </a>
                     <a
                       className={styles.modalButton}
-                      href={cvPdfEN}
+                      href={LINKS.resumeEn}
                       target="_blank"
                       rel="noopener noreferrer"
                       draggable="false"

@@ -6,9 +6,7 @@ import Tooltip from "../../components/Tooltip/Tooltip";
 import { socialLinks } from "../../data/socials";
 import { useCopyToClipboard } from "../../hooks/useCopyToClipboard";
 import styles from "./Linkbio.module.css";
-
-const cvPdf = "/docs/CV_Lucas_Oliveira_Dezembro2026.pdf";
-const cvPdfEN = "/docs/CV_Lucas_Oliveira_October2026.pdf";
+import { LINKS } from "../../constants/links";
 
 function Links() {
   const { t } = useTranslation();
@@ -124,9 +122,9 @@ function Links() {
             </div>
           </button>
           <a
-            href={cvPdf}
+            href={LINKS.resume}
             target="_blank"
-            rel="me noopener"
+            rel="noopener noreferrer"
             className={styles.linkItem}
             draggable="false"
           >
@@ -135,9 +133,9 @@ function Links() {
             </div>
           </a>
           <a
-            href={cvPdfEN}
+            href={LINKS.resumeEn}
             target="_blank"
-            rel="me noopener"
+            rel="noopener noreferrer"
             className={styles.linkItem}
             draggable="false"
           >
